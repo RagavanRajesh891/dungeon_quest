@@ -1,10 +1,4 @@
-struct Player{
-
-    int health;
-    int attack;
-    int defence;
-
-};
+#include "player.h"
 
 // set player stats at the start of the game
 void initialize_player(struct Player *player){

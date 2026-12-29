@@ -2,15 +2,6 @@
 
 #include "player.h"
 
-
-struct Player{
-
-    int health;
-    int attack;
-    int defence;
-
-};
-
 int main(){
 
     struct Player player;
