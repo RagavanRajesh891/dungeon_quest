@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 #include "player.h"
+#include "enemy.h"
 
 int main(){
 
